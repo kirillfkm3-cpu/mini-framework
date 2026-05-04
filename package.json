@@ -1,0 +1,9 @@
+{
+  "name": "aura-todomvc",
+  "version": "1.0.0",
+  "description": "TodoMVC на собственном JS-фреймворке с инверсией управления",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
